@@ -82,3 +82,4 @@ DerivedData/
 build/
 *.xcresult
 *.profdata
+opencode.json
